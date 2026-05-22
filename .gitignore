@@ -1,0 +1,20 @@
+target/
+*.class
+*.jar
+*.war
+*.log
+
+### IDE ###
+.classpath
+.project
+*.springBeans
+.settings/
+.idea/
+*.iml
+
+### OS ###
+.DS_Store
+Thumbs.db
+
+### Generated ###
+HELP.md
